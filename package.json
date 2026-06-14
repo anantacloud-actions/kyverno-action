@@ -20,8 +20,8 @@
     "undici": "^6.23.1"
   },
   "devDependencies": {
-    "@types/node": "^22.19.20",
-    "@vercel/ncc": "^0.38.3",
+    "@types/node": "^22.19.21",
+    "@vercel/ncc": "^0.44.0",
     "typescript": "^5.8.2"
   }
 }
